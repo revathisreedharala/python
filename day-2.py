@@ -47,6 +47,7 @@ print(d)
 
 #Identifiers-->names given to varibles,functions,classes,modules....
 #They also follow the rules of variables...
-
+a,b,c="codegnan",9,45
+print(a)
 
 
